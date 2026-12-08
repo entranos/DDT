@@ -206,7 +206,7 @@ All settings, with their defaults. Only include the ones you change.
 | `legendPosition` | `top` | `top`; `right`; `bottom` | Legend: Position. Between the title and the triangle, right of the triangle, or below it. |
 | `legendWidth` | `240` | number, min 60, max 800 | Legend: Width |
 | `legendRows` | `0` | number, min 0, max 30 | Legend: Rows. Most entries above each other. 0 uses as few rows as the width allows. |
-| `font` | (empty) | (empty) Roboto, 'RO Sans', 'RO Serif', 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
+| `font` | (empty) | (empty) Roboto, 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
 | `fontSize` | `16` | number, min 6, max 40 | Text and colours: Text size. Corner names; other texts scale with it. |
 | `textColor` | '#2B2B2B' | hex colour | Text and colours: Text colour |
 | `gridColor` | '#E0DCD4' | hex colour | Text and colours: Grid colour |

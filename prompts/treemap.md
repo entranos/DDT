@@ -250,7 +250,7 @@ All settings, with their defaults. Only include the ones you change.
 | `blockGap` | `20` | number, min 0, max 200 | Spacing: Between blocks |
 | `tileGap` | `0` | number, min 0, max 20 | Spacing: Between tiles |
 | `cornerRadius` | `7` | number, min 0, max 60 | Spacing: Corner radius |
-| `font` | (empty) | (empty) Roboto, 'RO Sans', 'RO Serif', 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
+| `font` | (empty) | (empty) Roboto, 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
 | `fontSize` | `14` | number, min 6, max 40 | Text and colours: Text size. Block names; other texts and icons scale with it. |
 | `textColor` | '#2B2B2B' | hex colour | Text and colours: Text colour |
 | `mutedTextColor` | '#8F8A82' | hex colour | Text and colours: Totals colour |

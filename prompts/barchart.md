@@ -249,7 +249,7 @@ All settings, with their defaults. Only include the ones you change.
 | `seriesGap` | `2` | number, min 0, max 40 | Bars: Between series |
 | `cornerRadius` | `5` | number, min 0, max 60 | Bars: Corner radius |
 | `showTracks` | `false` | `true` / `false` | Bars: Track behind the bars |
-| `font` | (empty) | (empty) Roboto, 'RO Sans', 'RO Serif', 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
+| `font` | (empty) | (empty) Roboto, 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
 | `fontSize` | `14` | number, min 6, max 40 | Text and colours: Text size. Bar names; other texts scale with it. |
 | `textColor` | '#2B2B2B' | hex colour | Text and colours: Text colour |
 | `mutedTextColor` | '#827D75' | hex colour | Text and colours: Axis text |

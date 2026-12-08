@@ -160,17 +160,6 @@ test('backgrounds: texts go with them', () => {
   assert.ok(contrastOf(tint.textColor, tint.backgroundColor) > 10)
 })
 
-test('Rijkshuisstijl: its own colours, exactly', () => {
-  const all = ['#007BC7', '#FFB612', '#275937', '#CA005D', '#8FCAE7', '#E17000', '#42145F', '#76D2B6', '#D52B1E', '#777C00', '#F092CD', '#154273', '#94710A', '#39870C', '#A90061', '#01689B', '#F9E11E', '#673327']
-  const made = makeColors(18, { style: 'rijk', seed: 5 })
-  assert.deepEqual([...made].sort(), [...all].sort())
-  ;['rijkCool', 'rijkWarm'].forEach(id => makeColors(6, { style: id, seed: 5 }).forEach(c => assert.ok(all.includes(c), `${id} ${c}`)))
-  assert.equal(makeColors(5, { style: 'rijkBlue' })[0], '#154273')
-  const tints = makeColors(4, { style: 'rijkTints', seed: 11 })
-  assert.ok(all.includes(tints[0]))
-  tints.slice(1).forEach((c, i) => assert.ok(oklch(c).l > oklch(tints[i]).l))
-})
-
 test('what is coloured in an editor, and how it is applied', () => {
   const many = chartDoc({ bars: [{ title: 'A', group: 'g', x: 1, y: 2 }], series: [{ id: 'x' }, { id: 'y' }] }).doc
   assert.deepEqual([chartPalette.targets(many).map(t => t.label).join(), chartPalette.nounFor(many)], ['x,y', 'series'])

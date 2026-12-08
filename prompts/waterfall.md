@@ -260,7 +260,7 @@ All settings, with their defaults. Only include the ones you change.
 | `periodGap` | `18` | number, min 0, max 200 | Widths: Beside totals |
 | `barGap` | `3` | number, min 0, max 60 | Widths: Between steps |
 | `cornerRadius` | `5` | number, min 0, max 40 | Widths: Corner radius |
-| `font` | (empty) | (empty) Roboto, 'RO Sans', 'RO Serif', 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
+| `font` | (empty) | (empty) Roboto, 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
 | `fontSize` | `14` | number, min 6, max 40 | Text and colours: Text size. Diagram and year names; other texts and icons scale with it. |
 | `textColor` | '#2B2B2B' | hex colour | Text and colours: Text colour |
 | `mutedTextColor` | '#827D75' | hex colour | Text and colours: Axis text |

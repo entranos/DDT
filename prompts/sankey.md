@@ -308,7 +308,7 @@ All settings, with their defaults. Only include the ones you change.
 | `titlePositionX` | `60` | number | Title: X |
 | `titlePositionY` | `60` | number | Title: Y |
 | `titleColor` | '#000000' | hex colour | Title: Colour |
-| `font` | (empty) | (empty) Roboto, 'RO Sans', 'RO Serif', 'Arial', 'Helvetica', 'Georgia', 'Verdana' | Labels and font: Font. Bundled fonts are embedded in exports. |
+| `font` | (empty) | (empty) Roboto, 'Arial', 'Helvetica', 'Georgia', 'Verdana' | Labels and font: Font. Bundled fonts are embedded in exports. |
 | `labelFontSize` | `11` | number, min 6, max 40 | Labels and font: Label size |
 | `labelTextColor` | '#000000' | hex colour | Labels and font: Label text |
 | `labelFillColor` | '#ffffff' | hex colour | Labels and font: Label background |

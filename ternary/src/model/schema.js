@@ -82,8 +82,6 @@ export const SETTINGS_BY_KEY = Object.fromEntries(SETTINGS.map(s => [s.key, s]))
 
 export const FONT_CHOICES = [
   { value: '', label: 'Roboto (default)' },
-  { value: 'RO Sans', label: 'RO Sans' },
-  { value: 'RO Serif', label: 'RO Serif' },
   { value: 'Arial', label: 'Arial' },
   { value: 'Georgia', label: 'Georgia' },
   { value: 'Verdana', label: 'Verdana' }

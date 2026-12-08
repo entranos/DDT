@@ -83,16 +83,6 @@ const OKABE = ['#0072B2', '#E69F00', '#009E73', '#CC79A7', '#56B4E9', '#D55E00',
 const TOL_BRIGHT = ['#4477AA', '#EE6677', '#228833', '#CCBB44', '#66CCEE', '#AA3377', '#BBBBBB']
 const TOL_MUTED = ['#332288', '#88CCEE', '#44AA99', '#117733', '#999933', '#DDCC77', '#CC6677', '#882255', '#AA4499']
 
-// The colours of the Rijkshuisstijl, the visual identity of the Dutch central government.
-const RIJK = {
-  hemelblauw: '#007BC7', donkergeel: '#FFB612', donkergroen: '#275937', robijnrood: '#CA005D', lichtblauw: '#8FCAE7', oranje: '#E17000', paars: '#42145F', mintgroen: '#76D2B6', rood: '#D52B1E',
-  mosgroen: '#777C00', roze: '#F092CD', logoblauw: '#154273', bruin: '#94710A', groen: '#39870C', violet: '#A90061', donkerblauw: '#01689B', geel: '#F9E11E', donkerbruin: '#673327'
-}
-const rijk = names => names.split(' ').map(n => RIJK[n])
-// Its tints are mixes with white: 30% and 15% of the colour.
-const tints = (hex, n) => along([hex, mixSrgb(hex, 0.3), mixSrgb(hex, 0.15)], Math.max(1, n))
-const mixSrgb = (hex, part) => toHex('#' + [1, 3, 5].map(i => Math.round(255 - (255 - parseInt(hex.slice(i, i + 2), 16)) * part).toString(16).padStart(2, '0')).join(''))
-
 const shuffled = (list, rnd) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a }
 
 // More colours than a set has: lighter and darker versions of it.
@@ -117,12 +107,6 @@ export const STYLES = [
   { id: 'okabe', exact: true, group: 'Sets', label: 'Okabe–Ito', text: 'A set made for colour-blind readers', make: fixedSet(OKABE) },
   { id: 'tolBright', exact: true, group: 'Sets', label: 'Tol bright', text: 'A set made for colour-blind readers', make: fixedSet(TOL_BRIGHT) },
   { id: 'tolMuted', exact: true, group: 'Sets', label: 'Tol muted', text: 'A set made for colour-blind readers', make: fixedSet(TOL_MUTED) },
-
-  { id: 'rijk', exact: true, group: 'Rijkshuisstijl', label: 'All colours', text: 'The colours of the Dutch central government', distinct: true, make: fixedSet(Object.values(RIJK)) },
-  { id: 'rijkCool', exact: true, group: 'Rijkshuisstijl', label: 'Cool', text: 'Its blues and greens', distinct: true, make: fixedSet(rijk('hemelblauw lichtblauw logoblauw mintgroen donkergroen donkerblauw groen mosgroen')) },
-  { id: 'rijkWarm', exact: true, group: 'Rijkshuisstijl', label: 'Warm', text: 'Its yellows, reds and purples', distinct: true, make: fixedSet(rijk('donkergeel robijnrood oranje paars roze rood violet geel bruin donkerbruin')) },
-  { id: 'rijkBlue', group: 'Rijkshuisstijl', label: 'Blues', text: 'From logoblauw to lichtblauw', gradient: true, make: n => along(rijk('logoblauw donkerblauw hemelblauw lichtblauw').concat('#DDEFF8'), n + (n > 3 ? 0 : 1)).slice(0, n) },
-  { id: 'rijkTints', group: 'Rijkshuisstijl', label: 'One colour', text: 'One of its colours in tints; which one is up to chance', gradient: true, make: (n, rnd) => { const pool = rijk('hemelblauw logoblauw donkerblauw donkergroen groen mosgroen robijnrood violet paars oranje rood bruin donkerbruin'); return tints(pool[Math.floor(rnd() * pool.length)], n) } },
 
   { id: 'balanced', group: 'Many colours', label: 'Balanced', text: 'All hues, at an even strength', distinct: true, make: (n, rnd) => scheme(n, rnd, { l: [0.52, 0.76], c: [0.1, 0.14] }) },
   { id: 'muted', group: 'Many colours', label: 'Muted', text: 'Calm, a little greyed', distinct: true, make: (n, rnd) => scheme(n, rnd, { l: [0.5, 0.78], c: [0.045, 0.08] }) },

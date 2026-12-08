@@ -1,6 +1,6 @@
 // PNG and SVG export shared by every editor. The app draws its diagram off-screen
 // (without editor overlays) into a group; this wraps it in an SVG the size of the
-// canvas. Bundled fonts (Roboto, RO Sans, RO Serif) are embedded so the file
+// canvas. The bundled font (Roboto) is embedded so the file
 // renders the same on machines that don't have them, and so PNG rendering can use them.
 
 const SVG_NS = 'http://www.w3.org/2000/svg'
@@ -14,9 +14,7 @@ const ROBOTO = [
 ]
 const BUNDLED_FONTS = {
   '': ROBOTO,
-  Roboto: ROBOTO,
-  'RO Sans': [font('RO Sans', 400, 'ROsanswebtextregular.woff', 'woff'), font('RO Sans', 700, 'ROsanswebtextbold.woff', 'woff')],
-  'RO Serif': [font('RO Serif', 400, 'ROserifwebregular.woff', 'woff'), font('RO Serif', 700, 'ROserifwebbold.woff', 'woff')]
+  Roboto: ROBOTO
 }
 
 const cache = new Map()

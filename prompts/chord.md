@@ -324,7 +324,7 @@ All settings, with their defaults. Only include the ones you change.
 | `labelDistance` | `16` | number, min 0, max 400 | Labels: Distance |
 | `labelWidth` | `180` | number, min 40, max 800 | Labels: Widest label |
 | `legend` | `top` | `top` above the diagram; `bottom` below the diagram; `none` | Legend: Legend |
-| `font` | (empty) | (empty) Roboto, 'RO Sans', 'RO Serif', 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
+| `font` | (empty) | (empty) Roboto, 'Arial', 'Georgia', 'Verdana' | Text and colours: Font. Bundled fonts are embedded in exports. |
 | `fontSize` | `14` | number, min 6, max 40 | Text and colours: Text size. Node names; other texts and icons scale with it. |
 | `textColor` | '#2B2B2B' | hex colour | Text and colours: Text colour |
 | `mutedTextColor` | '#827D75' | hex colour | Text and colours: Details colour |
